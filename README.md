@@ -1,19 +1,125 @@
-# Hi 👋, I'm salar rezaie
+# 👋 Hi, I'm Salar Rezaei
 
-\<h3 align="center">Software Engineer | Web Developer | AI Security\</h3>
+<h3 align="center">
+  Software Engineer · Web Developer · AI Security
+</h3>
 
-\<p align="left">   \<a href="[https://github.com/ryo-ma/github-profile-trophy](https://github.com/ryo-ma/github-profile-trophy)">     \<img src="[https://github-profile-trophy.vercel.app/?username=salar-pr](https://github-profile-trophy.vercel.app/?username=salar-pr)" alt="salar-pr" />   \</a> \</p>
+<p align="center">
+  I build web applications, design backend systems, and explore the security challenges of AI-powered technologies.
+</p>
 
-- 💻 I'm a **Software Engineer** with a background in Web Development.
-- 🌐 Experienced in building web applications and working with modern web technologies.
-- 🛡️ Currently working in **AI Security**, exploring the security challenges of AI-powered systems.
-- 👨‍💻 All of my projects are available at [GitHub](https://github.com/Salar-pr/ALL_code).
-- 📫 How to reach me: [**salar_pr@outlook.com**](mailto\:salar_pr@outlook.com)
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=salar-pr&theme=tokyonight&no-frame=true&margin-w=8" alt="GitHub Trophies" />
+  </a>
+</p>
 
-\<h3 align="left">Connect with me:\</h3>
+---
 
-\<p align="left">   \<a href="[https://linkedin.com/in/salar-rezaie-249764328](https://linkedin.com/in/salar-rezaie-249764328)" target="\_blank">     \<img align="center" src="[https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg](https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg)" alt="LinkedIn" height="30" width="40" />   \</a>   \<a href="[https://leetcode.com/u/salar_pr/](https://leetcode.com/u/salar_pr/)" target="\_blank">     \<img align="center" src="[https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg](https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg)" alt="LeetCode" height="30" width="40" />   \</a> \</p>
+### 👨‍💻 About Me
 
-\<h3 align="left">Languages and Tools:\</h3>
+- Software Engineer focused on building practical and scalable software solutions.
+- Experienced in **Full-Stack Web Development**, backend engineering, and API development.
+- Working with Python, Django, Django REST Framework, Node.js, and Express.js.
+- Building modern user interfaces with React, Next.js, and TypeScript.
+- Currently focusing on **AI Security** and the security of LLM-powered applications.
+- Interested in software architecture, application security, automation, and emerging AI technologies.
 
-\<p align="left">   \<a href="[https://www.w3schools.com/cs/](https://www.w3schools.com/cs/)" target="\_blank" rel="noreferrer">     \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg)" alt="csharp" width="40" height="40"/>   \</a>   \<a href="[https://www.djangoproject.com/](https://www.djangoproject.com/)" target="\_blank" rel="noreferrer">     \<img src="[https://cdn.worldvectorlogo.com/logos/django.svg](https://cdn.worldvectorlogo.com/logos/django.svg)" alt="django" width="40" height="40"/>   \</a>   \<a href="[https://git-scm.com/](https://git-scm.com/)" target="\_blank" rel="noreferrer">     \<img src="[https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg](https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg)" alt="git" width="40" height="40"/>   \</a>   \<a href="[https://www.linux.org/](https://www.linux.org/)" target="\_blank" rel="noreferrer">     \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg)" alt="linux" width="40" height="40"/>   \</a>   \<a href="[https://www.mysql.com/](https://www.mysql.com/)" target="\_blank" rel="noreferrer">     \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg)" alt="mysql" width="40" height="40"/>   \</a>   \<a href="[https://www.python.org/](https://www.python.org/)" target="\_blank" rel="noreferrer">     \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg)" alt="python" width="40" height="40"/>   \</a>   \<a href="[https://www.sqlite.org/](https://www.sqlite.org/)" target="\_blank" rel="noreferrer">     \<img src="[https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg](https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg)" alt="sqlite" width="40" height="40"/>   \</a>   \<a href="[https://react.dev/](https://react.dev/)" target="\_blank" rel="noreferrer">     \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg)" alt="react" width="40" height="40"/>   \</a>   \<a href="[https://nextjs.org/](https://nextjs.org/)" target="\_blank" rel="noreferrer">     \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg)" alt="nextjs" width="40" height="40"/>   \</a>   \<a href="[https://www.typescriptlang.org/](https://www.typescriptlang.org/)" target="\_blank" rel="noreferrer">     \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg)" alt="typescript" width="40" height="40"/>   \</a>   \<a href="[https://nodejs.org/](https://nodejs.org/)" target="\_blank" rel="noreferrer">     \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg)" alt="nodejs" width="40" height="40"/>   \</a> \</p>
+### 🛠️ Tech Stack & Skills
+
+**Programming Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,cs" alt="Programming Languages" />
+</p>
+
+**Backend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=django,fastapi,flask,nodejs,express" alt="Backend Technologies" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Django%20REST%20Framework-A9225C?style=for-the-badge&logo=django&logoColor=white" alt="Django REST Framework" />
+  <img src="https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" />
+</p>
+
+**Frontend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" alt="Frontend Technologies" />
+</p>
+
+**Databases & Data Management**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite" alt="Databases" />
+</p>
+
+**AI & AI Security**
+
+<p>
+  <img src="https://img.shields.io/badge/LLM%20Applications-412991?style=for-the-badge&logo=openai&logoColor=white" alt="LLM Applications" />
+  <img src="https://img.shields.io/badge/AI%20Security-8A2BE2?style=for-the-badge&logo=owasp&logoColor=white" alt="AI Security" />
+</p>
+
+- LLM Application Security
+- Prompt Injection & Jailbreaks
+- AI Agent and Tool Security
+- Sensitive Data Exposure
+- Secure AI Integration
+
+**Tools & Development Environment**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman" alt="Development Tools" />
+</p>
+
+---
+
+### 🛡️ Current Focus
+
+I'm currently exploring the intersection of **Artificial Intelligence and Cybersecurity**, with a particular interest in understanding how AI systems can be attacked, tested, and secured.
+
+My goal is to combine software engineering experience with security knowledge to build more reliable and secure applications.
+
+### 📌 Featured Projects
+
+Explore my repositories and development projects:
+
+<p>
+  <a href="https://github.com/Salar-pr/ALL_code">
+    <img src="https://img.shields.io/badge/Explore%20My%20Projects-GitHub-181717?style=for-the-badge&logo=github" alt="My Projects" />
+  </a>
+</p>
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=salar-pr&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=salar-pr&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=salar-pr&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
+### 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://linkedin.com/in/salar-rezaie-249764328" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://leetcode.com/u/salar_pr/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+  <a href="mailto:salar_pr@outlook.com">
+    <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+<p align="center">
+  <i>Building software. Exploring AI. Thinking about security.</i>
+</p>
